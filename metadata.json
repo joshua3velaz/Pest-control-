@@ -1,0 +1,7 @@
+{
+  "name": "PPCS - Professional Pest Control Services",
+  "description": "A modern, high-energy pest control website designed for the Puerto Rico market, featuring the PPCS brand identity with a tropical and professional aesthetic.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
